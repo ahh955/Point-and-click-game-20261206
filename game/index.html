@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantai Senja — Light the Lighthouse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="600"></canvas>
+  <div id="tooltip" hidden></div>
+  <div id="dialogue"><span id="speaker">Budi</span><span id="line">The sun is going down. The boats come home at nightfall — and the old lighthouse is dark.</span><span id="next">click to continue &#9660;</span></div>
+  <div id="inventory"><span id="invLabel">Budi's satchel</span><div id="slots"></div><span id="hint">Click a place to walk there. Click an object, then a place, to use it.</span></div>
+  <div id="winBanner" hidden>
+    <div id="winTitle">The boats are home!</div>
+    <div id="winText">The beam sweeps the bay — the fishing boats sail home, safe and sound.</div>
+    <button id="againBtn" type="button">Play again</button>
+  </div>
+</div>
+<script src="src/detail.js"></script>
+<script src="src/art.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/dialogue.js"></script>
+<script src="src/inventory.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
